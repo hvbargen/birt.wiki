@@ -16,3 +16,5 @@ The `pdfUAConformance` property muast be `PDF.UA-1`.
 BIRT does not support PDF/UA-2 yet.
 
 The `pdfaDocumentTitleEmbed` must be `true`.
+
+The `title` property must be set. It should be in the same language as defined by the `locale` property.
