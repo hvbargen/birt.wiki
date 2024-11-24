@@ -4,6 +4,7 @@ Images need an alternative text (`altText` attribute).
 Note that this property is a JS expression, you you need to enclose it in quotes.
 
 Example:
+
 ![image](https://github.com/user-attachments/assets/f7c65ddf-e6d9-4890-84e3-e30a923fc271)
 
 (The text is German here).
