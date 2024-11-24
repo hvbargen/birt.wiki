@@ -1,0 +1,1 @@
+I'll  use this Wiki for personal notes about the development of BIRT and with BIRT.
