@@ -11,4 +11,4 @@ I the image is actually text (for example, if you use a SVG image for rotated te
 
 If the image is just eye-candy and does not belong to the actual content, it must be marked as an artifact using the `Artifact` tag.
 
-**However, this tag is not yet supported/tested.
+**However, this tag is not yet supported/tested.**
