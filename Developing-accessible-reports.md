@@ -73,4 +73,7 @@ Whatever is rendered on the pages, it must be either be linked to a tag element 
 
 # What is needed in BIRT to generate PDF/UA?
 
-TBD
+- at [report level](report-level)
+- [overall layout structure](layout-structure)
+- [tables](tables)
+- [images](images)
