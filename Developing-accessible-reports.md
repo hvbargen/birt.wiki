@@ -76,4 +76,7 @@ Whatever is rendered on the pages, it must be either be linked to a tag element 
 - at [report level](report-level)
 - [overall layout structure](layout-structure)
 - [tables](tables)
+- [lists](list-items)
+- [grids](grid-items)
+- [HTML dynamic text](html-text)
 - [images](images)
