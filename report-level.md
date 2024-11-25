@@ -18,3 +18,9 @@ BIRT does not support PDF/UA-2 yet.
 The `pdfaDocumentTitleEmbed` must be `true`.
 
 The `title` property must be set. It should be in the same language as defined by the `locale` property.
+
+Last but not least: You should specify a TrueType font for the `report` predefined style.
+Note that even TOC entries need an embedded/subsetted font for PDF/A and PDF/UA.
+
+![image](https://github.com/user-attachments/assets/51336d56-5799-46da-bdeb-f3e41d019216)
+
